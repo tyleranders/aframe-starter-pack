@@ -6,14 +6,12 @@
   </head>
   <body>
     <a-scene>
+    <a-assets> 
       
-      <a-sphere position="0 1.25 -5" radius="1.25" color="#CCA67F"></a-sphere>
-     <a-sphere position="0 2.75 -5" radius=".9" color="#CCA67F"></a-sphere>
-       <a-sphere position="0 3.9 -5" radius=".5" color="#CCA67F"></a-sphere>
-      
-      <!-- <a-sky color="#ECECEC"></a-sky> -->
-      <!-- the enviroment entity includes a sky. Choose from the presets"none, default, contact, egypt, checkerboard, forest, goaland, yavapai, goldmine, threetowers, poison, arches, tron, japan, dream, volcano, starry, osiris, moon" -->
-      <a-entity environment="preset: egypt; dressingAmount: 500"></a-entity>
+    </a-assets>
+    <a-sphere position="0 1.25 -5" radius="1.25" color="#EF2D5E"></a-sphere>
+    <a-sky src="#sky"></a-sky>
+
     </a-scene>
   </body>
 </html>
